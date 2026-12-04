@@ -1,3 +1,3 @@
-to enrich: 23
-hits this run: 17; prop table: 7310 rows, 4904 with address
+to enrich: 73
+hits this run: 62; prop table: 7383 rows, 4966 with address
 csv updated with property columns
