@@ -1,4 +1,3 @@
-11-25-2026doc-ver.txt: 26 LP docs, 105 party rows
 11-30-2026doc-ver.txt: 27 LP docs, 126 party rows
 12-01-2026doc-ver.txt: 20 LP docs, 88 party rows
 12-02-2026doc-ver.txt: 24 LP docs, 99 party rows
@@ -8,4 +7,5 @@
 12-08-2026doc-ver.txt: 31 LP docs, 125 party rows
 12-09-2026doc-ver.txt: 13 LP docs, 45 party rows
 12-10-2026doc-ver.txt: 8 LP docs, 44 party rows
-db total: 7527 LP records; csv rows: 7527
+12-11-2026doc-ver.txt: 20 LP docs, 77 party rows
+db total: 7547 LP records; csv rows: 7547
