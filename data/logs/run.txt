@@ -1,11 +1,14 @@
-12-02-2026doc-ver.txt: 24 LP docs, 99 party rows
-12-03-2026doc-ver.txt: 27 LP docs, 91 party rows
-12-04-2026doc-ver.txt: 27 LP docs, 89 party rows
-12-07-2026doc-ver.txt: 14 LP docs, 57 party rows
-12-08-2026doc-ver.txt: 31 LP docs, 125 party rows
-12-09-2026doc-ver.txt: 13 LP docs, 45 party rows
-12-10-2026doc-ver.txt: 8 LP docs, 44 party rows
-12-11-2026doc-ver.txt: 20 LP docs, 77 party rows
-12-14-2026doc-ver.txt: 19 LP docs, 71 party rows
-12-15-2026doc-ver.txt: 4 LP docs, 10 party rows
-db total: 7570 LP records; csv rows: 7570
+Traceback (most recent call last):
+  File "/home/runner/work/broward-lp/broward-lp/fetch_broward.py", line 115, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/runner/work/broward-lp/broward-lp/fetch_broward.py", line 83, in main
+    tr, sftp = connect()
+               ^^^^^^^^^
+  File "/home/runner/work/broward-lp/broward-lp/fetch_broward.py", line 38, in connect
+    tr = paramiko.Transport((HOST, PORT))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/paramiko/transport.py", line 476, in __init__
+    raise SSHException(
+paramiko.ssh_exception.SSHException: Unable to connect to BCFTP.Broward.org: [Errno 110] Connection timed out
+NONZERO EXIT
