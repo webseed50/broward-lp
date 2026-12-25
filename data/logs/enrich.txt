@@ -1,9 +1,9 @@
-to enrich: 80
-121262574: API FAILED (GOMES,MARIA TERESA): Expecting value: line 1 column 1 (char 0)
-121262923: API FAILED (EDEWAARD,CABOT CRAIG): Expecting value: line 1 column 1 (char 0)
-121262932: API FAILED (KING,DWAYNE R): Expecting value: line 1 column 1 (char 0)
-121262989: API FAILED (CASTILLO,WILLIAMS): Expecting value: line 1 column 1 (char 0)
-121263033: API FAILED (CAMPBELL,MARSHA MARIA): Expecting value: line 1 column 1 (char 0)
+to enrich: 84
+121267871: API FAILED (OCCHIPINTI,PETE): Expecting value: line 1 column 1 (char 0)
+121268383: API FAILED (PANIAGUA,SHIRLEY): Expecting value: line 1 column 1 (char 0)
+121268499: API FAILED (BATSON,JILLIAN): Expecting value: line 1 column 1 (char 0)
+121268583: API FAILED (TUNSIL,MICHAEL GREGORY): Expecting value: line 1 column 1 (char 0)
+121268595: API FAILED (ELLIOTT-ACE,SHIRLEY): Expecting value: line 1 column 1 (char 0)
 5 consecutive failures — stopping
-hits this run: 0; prop table: 7576 rows, 5076 with address
+hits this run: 0; prop table: 7582 rows, 5076 with address
 csv updated with property columns
